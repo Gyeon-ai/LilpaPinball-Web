@@ -13,16 +13,6 @@
 
 주소 값은 화면을 꾸미는 데만 쓰이며 어디에도 전송되지 않습니다.
 
-## 실행과 빌드
-
-Node.js 24와 pnpm 11.19.0을 권장합니다.
-
-```powershell
-pnpm install
-pnpm dev
-pnpm build
-```
-
 ## 이미지와 라이선스
 
 소스 코드는 MIT 라이선스입니다. 그림과 글꼴에 관한 내용은 `NOTICE.md`를 보세요.
