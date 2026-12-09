@@ -33,6 +33,7 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
+      # 공통 파일 검사(tests/common-files.test.mjs)도 여기서 함께 돈다. 기초틀과 다르면 배포가 멈춘다.
       - name: Run tests and type check
         run: |
           node --import ./scripts/register-typescript.mjs --test tests/*.test.mjs
